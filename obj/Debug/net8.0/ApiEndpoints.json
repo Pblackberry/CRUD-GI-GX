@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "CRUD_gigx.Controllers.PersonasController",
+    "Method": "Create",
+    "RelativePath": "api/Personas/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "persona",
+        "Type": "CRUD_gigx.Models.Persona",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUD_gigx.Controllers.PersonasController",
+    "Method": "Delete",
+    "RelativePath": "api/Personas/Delete{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUD_gigx.Controllers.PersonasController",
+    "Method": "GetAll",
+    "RelativePath": "api/Personas/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUD_gigx.Controllers.PersonasController",
+    "Method": "GetById",
+    "RelativePath": "api/Personas/GetbyId{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CRUD_gigx.Controllers.PersonasController",
+    "Method": "Update",
+    "RelativePath": "api/Personas/Update{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "persona",
+        "Type": "CRUD_gigx.Models.Persona",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

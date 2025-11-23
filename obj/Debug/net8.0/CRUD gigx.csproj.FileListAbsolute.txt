@@ -1,0 +1,35 @@
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\appsettings.Development.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\appsettings.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.staticwebassets.endpoints.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.exe
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.deps.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.runtimeconfig.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\CRUD gigx.pdb
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.csproj.AssemblyReference.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.GeneratedMSBuildEditorConfig.editorconfig
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.AssemblyInfoInputs.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.AssemblyInfo.cs
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.csproj.CoreCompileInputs.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.MvcApplicationPartsAssemblyInfo.cs
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.MvcApplicationPartsAssemblyInfo.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\scopedcss\bundle\CRUD gigx.styles.css
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\staticwebassets.build.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\staticwebassets.development.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.csproj.Up2Date
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\refint\CRUD gigx.dll
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.pdb
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\CRUD gigx.genruntimeconfig.cache
+C:\UDLA septimo semestre\Metodologias de desarrollo\Semana 9\Api GI GX\CRUD gigx\CRUD gigx\obj\Debug\net8.0\ref\CRUD gigx.dll
